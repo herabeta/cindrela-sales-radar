@@ -306,10 +306,10 @@
   "125": [
     "Nigerian F1 fans, premium travellers, corporate guests and motorsport groups",
     "Flights + Hotels + Transfers + Premium Travel",
-    "Event is live — contact active prospects and resolve any immediate travel needs",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
     "Follow up today on any active enquiry and close remaining travel requirements",
-    "Qatar Grand Prix 2026 is currently underway in Lusail, Qatar; focus on immediate and remaining travel requirements"
+    "Qatar Grand Prix 2026 ends today in Lusail, Qatar; remaining travel enquiries should be handled immediately"
   ],
   "148": [
     "Footwear manufacturers, retailers, exporters, designers and business buyers",
@@ -378,9 +378,9 @@
   "131": [
     "Families, diaspora visitors, holiday groups and New Year leisure travellers",
     "Flights + Hotels + Transfers + Holiday Packages",
-    "Begin targeted outreach now; move qualified leads toward quotation",
-    "WARM",
-    "Follow up every 3–5 days with active prospects",
+    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "HOT",
+    "Follow up every 2–3 days with qualified prospects",
     "Countdown Nigeria 2026 is within 30 days in Nigeria — multiple cities; flight, hotel and transfer decisions should be moving now"
   ],
   "153": [
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-11-28T13:59:25.147184Z",
+    "generated_at": "2026-11-29T14:01:26.430385Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-11-28",
+    "reference_date": "2026-11-29",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
