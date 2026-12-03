@@ -322,10 +322,10 @@
   "149": [
     "Tech founders, digital professionals, investors, creators and event visitors",
     "Flights + Hotels + Airport Transfers + Business Travel + Event Travel",
-    "Contact today; focus on ready-to-book travellers and immediate availability",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
-    "Follow up every 24–48 hours on active enquiries",
-    "AfroFutureTech iFest 2026 is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
+    "Follow up today on any active enquiry and close remaining travel requirements",
+    "AfroFutureTech iFest 2026 ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
   ],
   "127": [
     "Nigerian F1 fans, premium travellers, corporate guests and motorsport groups",
@@ -338,10 +338,10 @@
   "150": [
     "Internet/networking engineers, telecom firms, cybersecurity teams and technical delegates",
     "Flights + Hotels + Transfers + Business Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "RISE Nigeria 2026 is within 30 days in Abuja, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "RISE Nigeria 2026 is within one week in Abuja, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "128": [
     "Nigerian football fans, supporters' groups, sports agencies and delegation planners",
@@ -386,9 +386,9 @@
   "153": [
     "Christmas holiday travellers, music fans, families and diaspora visitors",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Begin targeted outreach now; move qualified leads toward quotation",
-    "WARM",
-    "Follow up every 3–5 days with active prospects",
+    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "HOT",
+    "Follow up every 2–3 days with qualified prospects",
     "Christmas Eve Special — Detty December Fest 2026 is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
   ],
   "133": [
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-01T23:37:28.311734Z",
+    "generated_at": "2026-12-03T04:44:51.526680Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-01",
+    "reference_date": "2026-12-03",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
