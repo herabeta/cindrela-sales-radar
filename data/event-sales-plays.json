@@ -354,10 +354,10 @@
   "151": [
     "Exporters, manufacturers, distributors, international buyers and business delegations",
     "Flights + Hotels + Transfers + Business Travel + Group Booking",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "Made-in-Nigeria Export Exhibition 2026 is within 30 days in Abuja, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "Made-in-Nigeria Export Exhibition 2026 is within one week in Abuja, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "152": [
     "Families, diaspora visitors, carnival fans, entertainment groups and Lagos leisure travellers",
@@ -418,9 +418,9 @@
   "154": [
     "Music fans, diaspora visitors, entertainment groups and Lagos holiday travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Begin targeted outreach now; move qualified leads toward quotation",
-    "WARM",
-    "Follow up every 3–5 days with active prospects",
+    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "HOT",
+    "Follow up every 2–3 days with qualified prospects",
     "Detty December Fest — Legacy Headliner Night is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
   ],
   "156": [
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-04T05:49:16.297361Z",
+    "generated_at": "2026-12-05T14:06:51.687493Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-04",
+    "reference_date": "2026-12-05",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
