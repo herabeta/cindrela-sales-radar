@@ -330,10 +330,10 @@
   "127": [
     "Nigerian F1 fans, premium travellers, corporate guests and motorsport groups",
     "Flights + Hotels + Transfers + Premium Travel",
-    "Event is live — contact active prospects and resolve any immediate travel needs",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
     "Follow up today on any active enquiry and close remaining travel requirements",
-    "Abu Dhabi Grand Prix 2026 is currently underway in Abu Dhabi, UAE; focus on immediate and remaining travel requirements"
+    "Abu Dhabi Grand Prix 2026 ends today in Abu Dhabi, UAE; remaining travel enquiries should be handled immediately"
   ],
   "150": [
     "Internet/networking engineers, telecom firms, cybersecurity teams and technical delegates",
@@ -362,10 +362,10 @@
   "152": [
     "Families, diaspora visitors, carnival fans, entertainment groups and Lagos leisure travellers",
     "Flights + Hotels + Transfers + Holiday Packages + Event Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "Eti-Osa Carnival 2026 is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "Eti-Osa Carnival 2026 is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "130": [
     "Diaspora visitors, families, music fans, entertainment groups and leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-05T14:06:51.687493Z",
+    "generated_at": "2026-12-06T14:17:07.127219Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-05",
+    "reference_date": "2026-12-06",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
