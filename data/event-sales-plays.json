@@ -330,10 +330,10 @@
   "127": [
     "Nigerian F1 fans, premium travellers, corporate guests and motorsport groups",
     "Flights + Hotels + Transfers + Premium Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Abu Dhabi Grand Prix 2026 ends today in Abu Dhabi, UAE; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Abu Dhabi Grand Prix 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "150": [
     "Internet/networking engineers, telecom firms, cybersecurity teams and technical delegates",
@@ -429,7 +429,7 @@
     "Begin targeted outreach now; move qualified leads toward quotation",
     "WARM",
     "Follow up every 3–5 days with active prospects",
-    "CES 2027 is within the next 90 days; early outreach can capture travel demand before customers book elsewhere"
+    "CES 2027 is within 30 days in Las Vegas, USA; flight, hotel and transfer decisions should be moving now"
   ],
   "157": [
     "Nigerian tennis fans, families and premium leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-06T14:17:07.127219Z",
+    "generated_at": "2026-12-07T16:46:44.819803Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-06",
+    "reference_date": "2026-12-07",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
