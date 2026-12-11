@@ -346,10 +346,10 @@
   "128": [
     "Nigerian football fans, supporters' groups, sports agencies and delegation planners",
     "Flights + Hotels + Transfers + Group Travel",
-    "Contact today; focus on ready-to-book travellers and immediate availability",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
-    "Follow up every 24–48 hours on active enquiries",
-    "FIFA Women’s World Cup 2027 Final Draw is within one week in Brazil / Global; remaining travel enquiries are time-sensitive"
+    "Follow up today on any active enquiry and close remaining travel requirements",
+    "FIFA Women’s World Cup 2027 Final Draw ends today in Brazil / Global; remaining travel enquiries should be handled immediately"
   ],
   "151": [
     "Exporters, manufacturers, distributors, international buyers and business delegations",
@@ -370,10 +370,10 @@
   "130": [
     "Diaspora visitors, families, music fans, entertainment groups and leisure travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "Detty December 2026 is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "Detty December 2026 is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "131": [
     "Families, diaspora visitors, holiday groups and New Year leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-10T20:41:58.650806Z",
+    "generated_at": "2026-12-11T21:48:30.187010Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-10",
+    "reference_date": "2026-12-11",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
