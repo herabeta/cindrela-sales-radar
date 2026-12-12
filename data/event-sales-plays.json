@@ -346,18 +346,18 @@
   "128": [
     "Nigerian football fans, supporters' groups, sports agencies and delegation planners",
     "Flights + Hotels + Transfers + Group Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "FIFA Women’s World Cup 2027 Final Draw ends today in Brazil / Global; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "FIFA Women’s World Cup 2027 Final Draw has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "151": [
     "Exporters, manufacturers, distributors, international buyers and business delegations",
     "Flights + Hotels + Transfers + Business Travel + Group Booking",
-    "Contact today; focus on ready-to-book travellers and immediate availability",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
-    "Follow up every 24–48 hours on active enquiries",
-    "Made-in-Nigeria Export Exhibition 2026 is within one week in Abuja, Nigeria; remaining travel enquiries are time-sensitive"
+    "Follow up today on any active enquiry and close remaining travel requirements",
+    "Made-in-Nigeria Export Exhibition 2026 ends today in Abuja, Nigeria; remaining travel enquiries should be handled immediately"
   ],
   "152": [
     "Families, diaspora visitors, carnival fans, entertainment groups and Lagos leisure travellers",
@@ -437,7 +437,7 @@
     "Begin targeted outreach now; move qualified leads toward quotation",
     "WARM",
     "Follow up every 3–5 days with active prospects",
-    "Australian Open 2027 is within the next 90 days; early outreach can capture travel demand before customers book elsewhere"
+    "Australian Open 2027 is within 30 days in Melbourne, Australia; flight, hotel and transfer decisions should be moving now"
   ],
   "158": [
     "Nigerian CEOs, senior executives, investors, government leaders and policy delegates",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-11T21:48:30.187010Z",
+    "generated_at": "2026-12-12T20:32:44.660309Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-11",
+    "reference_date": "2026-12-12",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
