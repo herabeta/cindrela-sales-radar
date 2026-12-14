@@ -362,10 +362,10 @@
   "152": [
     "Families, diaspora visitors, carnival fans, entertainment groups and Lagos leisure travellers",
     "Flights + Hotels + Transfers + Holiday Packages + Event Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Eti-Osa Carnival 2026 ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Eti-Osa Carnival 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "130": [
     "Diaspora visitors, families, music fans, entertainment groups and leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-13T19:48:22.583863Z",
+    "generated_at": "2026-12-14T22:09:20.526983Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-13",
+    "reference_date": "2026-12-14",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
