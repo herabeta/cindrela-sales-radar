@@ -386,10 +386,10 @@
   "153": [
     "Christmas holiday travellers, music fans, families and diaspora visitors",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "Christmas Eve Special — Detty December Fest 2026 is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "Christmas Eve Special — Detty December Fest 2026 is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "133": [
     "Families, diaspora visitors, church groups and Christmas holiday travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-16T15:53:04.014810Z",
+    "generated_at": "2026-12-17T11:31:26.253228Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-16",
+    "reference_date": "2026-12-17",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
