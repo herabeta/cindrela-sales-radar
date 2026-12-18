@@ -1,41 +1,9 @@
 {
-  "generated_at": "2026-12-17T11:30:15.428127+00:00",
+  "generated_at": "2026-12-18T11:00:26.528174+00:00",
   "engine": "Phase 2 event discovery inbox",
   "status": "discovery_only",
   "rule": "Discovered news is never promoted directly to Sales Opportunities. Verify official source, date, location and Nigeria travel-sales relevance first.",
   "items": [
-    {
-      "title": "Press Conference 2026 - Energy News Network",
-      "source": "Energy News Network",
-      "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcG1INGlZcWlrYUNNTlJnWXFmMXFCbDY2UUs3cXZxejhEZkFYUnRhTDB3QlVIM1hfWnRVSGVuT1gyZnp1OHB2NE53NXJORVFRbUU5VzZzc2dMZEVyMzF6NU1BN3NQYmFUc2duNEVoU3lGbmhRNWxpZmI2LVI5MWNrazJrbw?oc=5",
-      "published": "Wed, 23 Sep 2026 19:37:57 GMT",
-      "query": "Nigeria Abuja new event conference exhibition 2026 2027",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": true
-      }
-    },
-    {
-      "title": "Beauty West Africa Announces Three-Day Conference Programme for 2026 Chaired by Ezinne Alfa - THISDAYLIVE",
-      "source": "THISDAYLIVE",
-      "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUowSnRNZTVhdEJNNzcxb2U5aG1LMFBXTDI4bTBJQlgwYWZhQ2pQclVvNkJoTGxnZnRzbVE0Tm1KbHdpbUQya19KOGZpMGNaTTl1cHZ1elc5SHVzbWhVTk45eUJkWThoNGxIYUdPZmJPbDR0S1hHSFE5UFlJQmlpVjQyNm96NVpDTkRrd1ZUZk5JUGNJM3JJbjY2eGp5dW9EVEY4V0djVEZKSkI3dEZoc0gtbnR2NVlDWXdBRGlKYVhGX3p4Wl9yODI4WQ?oc=5",
-      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "query": "Nigeria Abuja new event conference exhibition 2026 2027",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": true
-      }
-    },
     {
       "title": "Enugu wins hosting right for NSE 2027 Conference - The Guardian Nigeria News",
       "source": "The Guardian Nigeria News",
@@ -53,11 +21,27 @@
       }
     },
     {
-      "title": "Nigeria To Host 2026 Global PR And African PR Forums - Arise News",
-      "source": "Arise News",
-      "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ZmhoTVhTNFp1VVNaZ3V5SUU2bmdXeXNSX2RMdEtETmtvMEtGRWY1aXpCdWk0RmlMd0FWYmhrN1ZpSzlQM21LUWExazlza2NjUGJPM2JreVhoZTFjMWpzcFZJcGljRnNYTVdyZmxRdzBBR2lBUUhGbjlWSE5McGs?oc=5",
-      "published": "Tue, 23 Dec 2025 08:00:00 GMT",
+      "title": "Press Conference 2026 - Energy News Network",
+      "source": "Energy News Network",
+      "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcG1INGlZcWlrYUNNTlJnWXFmMXFCbDY2UUs3cXZxejhEZkFYUnRhTDB3QlVIM1hfWnRVSGVuT1gyZnp1OHB2NE53NXJORVFRbUU5VzZzc2dMZEVyMzF6NU1BN3NQYmFUc2duNEVoU3lGbmhRNWxpZmI2LVI5MWNrazJrbw?oc=5",
+      "published": "Wed, 23 Sep 2026 19:37:57 GMT",
       "query": "Nigeria Abuja new event conference exhibition 2026 2027",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": false,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": true
+      }
+    },
+    {
+      "title": "Guardian Woman Festival 2027 opens sponsorship, partnership opportunities - The Guardian Nigeria News",
+      "source": "The Guardian Nigeria News",
+      "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV0JZM25IWHNWcGtkRnJvMW96WjgtcDZYeE9LVHRrUnp4ODBaZ20tUzd3M2V5ejdqU0R4WUhXel8yejlOTGg4cjN0aHozRklDemx6ZjZvUG9JTktzaGNOWDNsS2JGTWZ5ZExUUEVjbWpvRHV1clFPUGh3QTAxVzc1cmI4V0diTkhjNjhiZWR2cFhtNXY5X1dtR01qX2NmMVBzRGZjUU5wMTU4Y1lE?oc=5",
+      "published": "Sat, 12 Sep 2026 07:00:00 GMT",
+      "query": "Nigeria Lagos new event conference exhibition festival 2026 2027",
       "detected_date_text": "",
       "official_source_hint": false,
       "status": "needs_verification",
@@ -80,22 +64,6 @@
       "verification": {
         "date_confirmed": false,
         "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": true
-      }
-    },
-    {
-      "title": "SAIPEC 2027 programme sets three themes for Lagos energy meeting - NewsGhana",
-      "source": "NewsGhana",
-      "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlBwWDV2bHFWb3ByWDVYMi00U3BiVkVscVZEOUJZWFNtWmF6WDBmUWVSWTE5bWtwTXhrMVRoVWp6aDFhcXVkeWhXWUFMWjJha053U2RTazN5aTR4dHBiMXRIQlEyZUpXZC1PY3JMLTk0U1RPTmhGbHNmMjQ3Y2h6aUdKMGJFY0pBUnBpTFdHc1VXZzB0?oc=5",
-      "published": "Tue, 15 Dec 2026 09:31:02 GMT",
-      "query": "Nigeria Lagos new event conference exhibition festival 2026 2027",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": true,
         "official_source_confirmed": false,
         "nigeria_sales_relevance_confirmed": true
       }
@@ -181,10 +149,74 @@
       }
     },
     {
+      "title": "INTERMAT Paris 2027 targets African infrastructure market with summit - Business News Nigeria",
+      "source": "Business News Nigeria",
+      "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVZQbmFqeHJBTEkycFVZbTZrd19rWFhjMkwxOVdnZ29mNU0tV25naW9wNk5WajVyZkV6b0pVZklGdDdVbVVQc1gwR3p0QlVGUWx0Ym5HWktxV0Rxc2hWTlFKcTduQ3VmLWJqV1VJZ2pKUnBMR25nYndGaDJWWllyNHlCNnFDY25KckNHWWhCeGI3UjAzaEloREpfYVhqUGY3a2ExQUt6TVR2cXRlSFRlMXJvMUozUQ?oc=5",
+      "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "query": "international conference exhibition summit 2026 2027 Nigeria attendees",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": true,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": true
+      }
+    },
+    {
+      "title": "Russia-Africa Summit 2026: Outcomes and Future Perspectives - Business Post Nigeria",
+      "source": "Business Post Nigeria",
+      "discovery_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVZxUEhRaTNWMWt2d0dGcWFPTFY0Y21QTEdpdHVtVThPZ0VVYkl6engxSkxuVGdwS1NxMm5EMGJsRzBlLVNLMkNMZUk0SXlKcURZMzJuSHRDQzRiT3VnbGtONjd1Rk1JME1fM0l1Wm0wYmNvVFRqUXVKOHdDbnRfWXdiVUJJWTlzOGhJdTdVZF9XVEk?oc=5",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "query": "international conference exhibition summit 2026 2027 Nigeria attendees",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": true,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": true
+      }
+    },
+    {
+      "title": "Which teams have qualified for the FIFA Women’s World Cup 2027? - Al Jazeera",
+      "source": "Al Jazeera",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmxnX3dmZWJMVkV6aDhVSktfdnhRbUFhSEdINm5tTm8xd2p6YURMeXF6WUU2NGREcGw1Q2xBanpZcEJyRVlIeWNFTHk2NXpPVnYxaFhtNDgtWVRSdTZ4ZnBKRk5nVzNlak95ZWpwNjl0QXAyTVFXMEpxa2xhZlozWWhfYk8xWUtyWWV1dkt2WFo1cW1HMW9jZG51SGtXeTRoWU5CWXp5c9IBrAFBVV95cUxON05KMnhOSzVfSnJ3SW14VXp2dFAxeEdJY3NER0RwNGt3VjNXbTJHQVdyb2RIN25vRjJ3QVhRTTJMR2t3eE9mUnRhSHNQbm8tTEwydXpabGNqWDJubmVwMDR3cWJ2NDVobm51ZmRHLTlnQWM2SDRCRjNXYmNxT3VzaEJMNEJIMEdJYUJfVHdfUWxWOGxJMV8wSzItSDhibHI2Ti1iNUpJSzFMT2NV?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "query": "FIFA football tournament 2026 2027 upcoming",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": false,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": false
+      }
+    },
+    {
       "title": "2027 FIFA Women's World Cup: Format, groups, who has qualified - ESPN",
       "source": "ESPN",
       "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkxPazZiUkkweXdLNlhuQmhDZkNpaVlDaXpGTEU3bmxWSHBqOElUZmVXSExKc1JvaFpiaHlTQ2F6TDFGVzB1RXZWSVRvN1FlR0ozb3JlN0hDOTVGQ29hVmtTa0NsOFFoWDVETGNJRDFKVS1YSEk0N05kQnp4NFN5cGVSU1dHTi16bWJMaFYxdDJ6bWNJWTBKRTNobW9kSUNLN0RuaXA1Q0s3cEZ2WWkxQ2tn?oc=5",
       "published": "Fri, 11 Dec 2026 18:46:00 GMT",
+      "query": "FIFA football tournament 2026 2027 upcoming",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": false,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": false
+      }
+    },
+    {
+      "title": "FIFA Women's World Cup 2027: The Road to Brazil Starts Here - Netflix",
+      "source": "Netflix",
+      "discovery_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQVVnWWJQQjNESUx5Nldjd0xSZFBsUDl6d2FldzVvR3Q1UWhwU0FQaGF4RFNIdk5qdTh3Mm01bFFmSkNpOWJUdHFJVVRyRnpLbzk1TnZRSjB3d1NIUnJIY0Y2UTFoa0dHWlFXSVpNY0ZlVVE?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
       "query": "FIFA football tournament 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -204,22 +236,6 @@
       "query": "FIFA football tournament 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": true,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
-      "title": "FIFA Women's World Cup 2027: The Road to Brazil Starts Here - Netflix",
-      "source": "Netflix",
-      "discovery_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQVVnWWJQQjNESUx5Nldjd0xSZFBsUDl6d2FldzVvR3Q1UWhwU0FQaGF4RFNIdk5qdTh3Mm01bFFmSkNpOWJUdHFJVVRyRnpLbzk1TnZRSjB3d1NIUnJIY0Y2UTFoa0dHWlFXSVpNY0ZlVVE?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "query": "FIFA football tournament 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
       "status": "needs_verification",
       "verification": {
         "date_confirmed": false,
@@ -389,11 +405,11 @@
       }
     },
     {
-      "title": "American ATP player wins wildcard to the 2027 Australian Open - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "discovery_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVDFHM3pNU3pPU2dWUkpzTUVybHdRdW9RUkNrcmVQbmMtMUZZb1VuMFlaOGFHcGJZbkRTaHhDWXBHVHhja3RaZHk2S0FnaFVvUTEtOUs3R1IyNzZoZUZWbWZmbVZEb2VpUEhxS3NnU3BJajdBX3Rha3RaQktUY1NxME1RVnl5YTQ1M3ZuZHhWTS1uNWc?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "ATP WTA tennis 2026 2027 upcoming",
+      "title": "Yaxel Lendeborg Reaffirms Commitment to Dominican Republic Ahead of 2027 FIBA World Cup - Howl.Link",
+      "source": "Howl.Link",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lNkYtcnpEZDd5WXRxNVF5aGZKd3JnOXUwb3ZKWkktM25zRG9hWTJSMFBURHNnUjJtRnhJ?oc=5",
+      "published": "Fri, 18 Dec 2026 06:25:52 GMT",
+      "query": "FIBA basketball 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
       "status": "needs_verification",
@@ -421,10 +437,10 @@
       }
     },
     {
-      "title": "FIBA Men's Basketball World Cup 2027: Who has qualified for the finals? | Team list - Olympics",
+      "title": "FIBA Basketball World Cup 2027 Qualifiers: All results, standings, and full schedule - Olympics",
       "source": "Olympics",
-      "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVVYTlF2d1JyOUtFVi1keGhGVGRpcTRNbW5QS19ybHhqeF92NFZQSjBSenV2NVlZVnhVbnktYUdTWi1EYThCQXlhQUFDaXp5TGJqSGtXaVhGbU02Y3RhUUVkRDktcDRYWVZ4elk3Vk9saE9MMVRqdUdsdnNwR1Fla2dRaTM4U3NSWU8taUM0RmNZQ0xFTk9LSE1kcktueXpSR3RpQQ?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU5kamMzQTY2T3AtTldrNW53dmZYYnFrUVB0UVNkUlBfX1hqdXVvLUQzbUdVbU9qMi1XUTJxTE1nYks1cDB3aEZrSWI4SV9VazVkOWtvRi1hb2E1VkNpS1pqVFl4SHFQeXlqSzlZS1QwcW1QNFl2Y2syQk5OeWpKZHhMUmtIV29Qa0E0a2s4eV9mWVJhUWlOa0U3WkNmWW8?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "query": "FIBA basketball 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -437,10 +453,10 @@
       }
     },
     {
-      "title": "FIBA Basketball World Cup 2027 Qualifiers: All results, standings, and full schedule - Olympics",
+      "title": "FIBA Men's Basketball World Cup 2027: Who has qualified for the finals? | Team list - Olympics",
       "source": "Olympics",
-      "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU5kamMzQTY2T3AtTldrNW53dmZYYnFrUVB0UVNkUlBfX1hqdXVvLUQzbUdVbU9qMi1XUTJxTE1nYks1cDB3aEZrSWI4SV9VazVkOWtvRi1hb2E1VkNpS1pqVFl4SHFQeXlqSzlZS1QwcW1QNFl2Y2syQk5OeWpKZHhMUmtIV29Qa0E0a2s4eV9mWVJhUWlOa0U3WkNmWW8?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVVYTlF2d1JyOUtFVi1keGhGVGRpcTRNbW5QS19ybHhqeF92NFZQSjBSenV2NVlZVnhVbnktYUdTWi1EYThCQXlhQUFDaXp5TGJqSGtXaVhGbU02Y3RhUUVkRDktcDRYWVZ4elk3Vk9saE9MMVRqdUdsdnNwR1Fla2dRaTM4U3NSWU8taUM0RmNZQ0xFTk9LSE1kcktueXpSR3RpQQ?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "query": "FIBA basketball 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -517,26 +533,10 @@
       }
     },
     {
-      "title": "Teams set for the Second Round of the FIBA Basketball World Cup 2027 Asian Qualifiers - FIBA Basketball",
-      "source": "FIBA Basketball",
-      "discovery_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQW5pZTB6NkNOMzloNFczS1NOSXNEMk1yLU96N3gxQ19oZHpfb1VkTFJVV1JQVVdseDJWb2UxQ3VBR1VNb2lQYmJtOFVMS1hMZnZPa1l4RnBrMTlQNndCWGpvYWxBV2xOSGlHSVRIZE1rSlRSbUwwcVBMZDdFSndRcW03TDdGQ3pfaEZfdFNWcnUzQ1YtXzZyX1FjVzI1NjgxXzdFM00tZ2VoV1lTZDNYTzBlajRXVjhab1pxaEJCNXZBRGlpMTltR2ZGaFZCcUJLU2NnNDBYOVpGNnViR0lGZ2NPRTBVUFJGWVJvYUI1TVpaSFFLLWxvTnpPRUo3aGEyQUhoUW53?oc=5",
-      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "query": "FIBA basketball 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
       "title": "World Test Championship (2025-2027) Points table - Cricbuzz",
       "source": "Cricbuzz",
       "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDRUZGNaQTdodHVlTGNqdUtZY0xGcElHMjF5Y0NiX1dZc2d1eXh5UnNJRFlWcGh3MUxSV1M5cXplWHQ5d3FkUjJ0MV95ekRsMTlIYXVLMEtGbFZWMXFlbEdncDVkMVpJVnpOc2REWDY2bVk0b2NLbnYwdGZ0c2RabVZHSnV2cU5wajBMVw?oc=5",
-      "published": "Thu, 17 Dec 2026 09:12:22 GMT",
+      "published": "Fri, 18 Dec 2026 07:57:42 GMT",
       "query": "ICC cricket 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -565,42 +565,10 @@
       }
     },
     {
-      "title": "Phase 1 of ticket sales for CWC 2027 opens on 14 December - ICC",
-      "source": "ICC",
-      "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUwwckxfRml0a1RqdEQzOUtuVXFxLWFMYjhkbG1ZTkhhTTFtYXZnckFjOVpxbTJUbUgxSHM4YnJ0V093VzVILVJQaUdfckVJX3NNelZDQ0JRRW1nVXY5Ung1Ykh1dXZ4TzFaWmdpRlhwSDNCQU45VEs2d1dMMUw3QlJLNGR4WFNjWnhTZm91Q0ZhczlySVQtdHlVcmg4N3o4SmZXb2hNb1JnYlBCa01jTXBiQms5X2ptVjg3dUItZTM2OWJwVmIxMw?oc=5",
-      "published": "Sun, 13 Dec 2026 09:34:10 GMT",
-      "query": "ICC cricket 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
       "title": "Goa Concerts and Festivals 2026–27: The Season Calendar - ItsGoa",
       "source": "ItsGoa",
       "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVRheFo3OHljWmU3UTk1OVNXWkZoQTlLYllnUF96aUtfd0JfdE1rdy1QMFVOckJLYklWTW9XbHpmZzRhYnNQaWFCSVltejl5SHl4Q2dqbTVKc1lBUERYS21RNlF1cEYwaTYwZmllTFd3ZDB0Q0ViT0NUbEZQdDVMUA?oc=5",
       "published": "Tue, 15 Dec 2026 02:52:56 GMT",
-      "query": "major festival carnival 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
-      "title": "Camp Flog Gnaw 2026: Tyler's Evolved Music Carnival - EBONY Magazine",
-      "source": "EBONY Magazine",
-      "discovery_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFp4bG9TbVk3UUg2SEVyeE42bUl5QmFqZi0xX1Q3cVFtbVlNVzNvd3Zzdm5ON194eUN6VXdvTjBrNkR0N1hIZWpVcldYWjUwdWhSX0pfRDdYMzVpNDFiaGtzNnAxOHJoNERlS2x3S252Tjc4c29oUW1oOXhydnpPRlZkQ3UtaDlnNDlmME9JNm1yZERYTHdIY1p5Zw?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "query": "major festival carnival 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -757,6 +725,22 @@
       }
     },
     {
+      "title": "Miami to host AI World Conference 2027: live the trends shaping the future of business in the 6th Tech Revolution - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "discovery_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGZ6V2lLUlhtcnVTZTROMkt3eUlBMHdNcXhRZFd0UXdtcEhReFZUZFJfbktWUzdDVXN1c0tQTlNHbHlZdDRQTDU1dEU4WGN2NlU3OF9ETUxnbThpTHdHa09jM3h1c0xQZENvdVJMUERPRGFsendKbGZRSUxPMm9LXzd5cENmR1pwQ3AxcVZDSVcyRzdiZHlibGx3?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "query": "global business conference summit 2026 2027 upcoming",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": false,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": false
+      }
+    },
+    {
       "title": "Industry Leaders Spotlight AI Supply Chain Innovations at AAPSCM 2026 Summit, Set 2027 Conferences in Riyadh and Dallas - The Clarion-Ledger",
       "source": "The Clarion-Ledger",
       "discovery_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWVZyM1o3MEtxd1k1QzltLWsyQUNBeGhXMS02bzI1R1V0Y3JRM0I5T1JVMmtQTEo1QnV2NDhPSEdYYnhPUXV2TVg1VUFDM1pFVUxSb1lSaTJwLVpselpyZ1dYMnRGLURQMGNPaF9oQWd0clprdDFXVTRwaExIM3JVMElZdkFIYXQxZE1hanY4SnNHYVFPYzZvWUQ1VVBqdEdXVV9fTnltOU5LdVJIUkpOU3JySDVMaE9yRXNzMWJSY3doREpmMmV5VWl4VVZjWVVnWF8zRkp1NVQ0Q0tXNVk3V2phbjh0d2xYTzFTUzlBNV9veGludGxfb1BGRTRGT3VpY0lrNE9Ebw?oc=5",
@@ -837,10 +821,10 @@
       }
     },
     {
-      "title": "UK-EU reset summit deal sealed, US chip export controls tighten and Empowering Global Trade 2026 - The Chartered Institute of Export & International Trade",
-      "source": "The Chartered Institute of Export & International Trade",
-      "discovery_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcEsxUFVjLWlNSEpReEhQMFUtV2txUXdCWkQxMXZrNzRGbHpXTVNxWEtPT1B4dDNJcmNZbjNCdTltWHJBMEozbDZ1RFF4SDNTemo2XzdKVGFzVUQwODE4elZrWG1wQUFqX0JGSlhhZzR0UEh1ajFYeFR5alktLWRIOUVBZWtUU1IzcUp0ajN2VEVwemJWdm9oelhLVXd1SWJVYUwtVTloM0J5QUZaYWhKQ2pNYS1GZDd5dGpQLWZ5NUVTLUJNb1djUlBNVEJfWEUtLUZENmdud1g1RWx5R21jVHJYVXRQUlMwbm1qMUxGS2Zydw?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "title": "UAE–India Summit 2026: New speakers added to the programme - Gulf Business",
+      "source": "Gulf Business",
+      "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTg5N2ZqbkhWZDlycjhrcXZOUFdzSlpvNm5xT0pZa1RiZk5sNnloSW9pRFNUWGRaeTY5TW5kMzJkOE1zYU5HOEcyWjZWYzZBSHNNVThTX3FQTVVrYmJ0N2h1UnpCaWNDeXEtS1NlOHFUQUhxZ1JWdGMySmtJNkx3c2Fqdk9DSDZ0NVZKZ3R5aw?oc=5",
+      "published": "Thu, 19 Nov 2026 11:19:59 GMT",
       "query": "global business conference summit 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -869,42 +853,26 @@
       }
     },
     {
+      "title": "The Week Ahead in International Trade: Empowering Global Trade Conference 2026 and the EU-UK leadership summit - The Chartered Institute of Export & International Trade",
+      "source": "The Chartered Institute of Export & International Trade",
+      "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSUhqUzBtbkstSk5pMUVud21RR1BfOFlqVjdoWkFRR2RsSUktSUNTYkN6aTY4ZzlfZ0lyVVlmbjRfTk5oTS1xdXhkS241QUgxNDRNLTQ5NGx3MGlXZ3FRNGZZbjVxZjVXbFJqR2tPbzM5aFJQamlOdkJEdFdtZjhLQnc1Z2IyVGgxQlpDckJudWpjdk03R01IM0RhSS03NFRwekVaaW5uQUhBQlU1NS1UTU5YMklkbE9peDNTeElDT3VjMFhIak1Qa2hoYlhFclpXZkpYSW1tZ2xpX0c4Mko2WFNDelFSYy14YTdybg?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "query": "global business conference summit 2026 2027 upcoming",
+      "detected_date_text": "",
+      "official_source_hint": false,
+      "status": "needs_verification",
+      "verification": {
+        "date_confirmed": false,
+        "location_confirmed": false,
+        "official_source_confirmed": false,
+        "nigeria_sales_relevance_confirmed": false
+      }
+    },
+    {
       "title": "iGaming Conferences & Events Calendar 2027: Dates & Venues - European Gaming",
       "source": "European Gaming",
       "discovery_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05cDR1dzdnMVFKU2dPa0hJZmIwVEhoQXZVNzFxMzNqRTBDcldJRlVsUGRWV0tsM0hVeDRwVnBvNm9Dd1o5amM0eENKMXhad0F6ajNXVmtxZWp6YzdONkJTVlBRRFpkSkxoNGNza3ZWTkRmUQ?oc=5",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "query": "global business conference summit 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
-      "title": "UAE–India Summit 2026: New speakers added to the programme - Gulf Business",
-      "source": "Gulf Business",
-      "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTg5N2ZqbkhWZDlycjhrcXZOUFdzSlpvNm5xT0pZa1RiZk5sNnloSW9pRFNUWGRaeTY5TW5kMzJkOE1zYU5HOEcyWjZWYzZBSHNNVThTX3FQTVVrYmJ0N2h1UnpCaWNDeXEtS1NlOHFUQUhxZ1JWdGMySmtJNkx3c2Fqdk9DSDZ0NVZKZ3R5aw?oc=5",
-      "published": "Thu, 19 Nov 2026 11:19:59 GMT",
-      "query": "global business conference summit 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
-      "title": "The top hospitality conferences in 2027 - Hotel Dive",
-      "source": "Hotel Dive",
-      "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vMnpIdGc5UmpsLUlIdzM4ZHpQZ2d3eEM5cVlHVXJpTHUyWk5xdUt1aVVUeV9xQXZHaTZoVHZiTGZ2TFVtbVh0OTVtZlFjYzVReVpJTDlQd1JJNjl1SUJFaWt6UHA1Q1V0ZG13V0M0NmpOenNJLXpCZXpPYw?oc=5",
-      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "query": "global business conference summit 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
@@ -1001,22 +969,6 @@
       "source": "World Travel & Tourism Council (WTTC)",
       "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVEZ4RkV0THBTNVpmX1pWbl9URGtwUm5wREZnamJOYmtMVjVRTWRBa1RNNlZXSzdudURNNmIwQTZzNzhraHNBd1JFN1hvWXFCMUs0QXpqeWhJRWM?oc=5",
       "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "query": "tourism travel event 2026 2027 upcoming",
-      "detected_date_text": "",
-      "official_source_hint": false,
-      "status": "needs_verification",
-      "verification": {
-        "date_confirmed": false,
-        "location_confirmed": false,
-        "official_source_confirmed": false,
-        "nigeria_sales_relevance_confirmed": false
-      }
-    },
-    {
-      "title": "EXPO 2027 Belgrade Creates New Business Opportunities for Serbia and North Macedonia - Breaking Travel News",
-      "source": "Breaking Travel News",
-      "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFMxNmp1NXN4ZnA5MFdUVDEwS2NnZjNyMlE4ZE1jMUNNYzM5THpkYUtlQlE1LWtWNTUzaElYOHZEc1dpV2VtZzJNbmRKbGhzWUR5YTdYR3EtM0FWRVc5MkRmNHZ2UmxZMGl6clJEa0xhOTNXRHNHdGpGWllJMFluTTYtUW9yQlg2LVVwcFgzR3NzVDlqZmo3ZHc0LXZHTjhpN1dvTnAwTU1RZ2ZnbkhHazlRb2pZb2dfUzhlQWtRSnA?oc=5",
-      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
       "query": "tourism travel event 2026 2027 upcoming",
       "detected_date_text": "",
       "official_source_hint": false,
