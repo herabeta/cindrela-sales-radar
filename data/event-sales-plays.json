@@ -370,10 +370,10 @@
   "130": [
     "Diaspora visitors, families, music fans, entertainment groups and leisure travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Detty December 2026 ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Detty December 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "131": [
     "Families, diaspora visitors, holiday groups and New Year leisure travellers",
@@ -418,10 +418,10 @@
   "154": [
     "Music fans, diaspora visitors, entertainment groups and Lagos holiday travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "Detty December Fest — Legacy Headliner Night is within 30 days in Lagos, Nigeria; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "Detty December Fest — Legacy Headliner Night is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
   ],
   "156": [
     "Nigerian tech founders, CTOs, product teams, investors and corporate innovation leaders",
@@ -445,7 +445,7 @@
     "Begin targeted outreach now; move qualified leads toward quotation",
     "WARM",
     "Follow up every 3–5 days with active prospects",
-    "World Economic Forum Annual Meeting 2027 is within the next 90 days; early outreach can capture travel demand before customers book elsewhere"
+    "World Economic Forum Annual Meeting 2027 is within 30 days in Davos, Switzerland; flight, hotel and transfer decisions should be moving now"
   ],
   "159": [
     "Nigerian Formula E fans, motorsport groups and premium leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-18T11:01:53.470095Z",
+    "generated_at": "2026-12-19T10:32:27.189499Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-18",
+    "reference_date": "2026-12-19",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
