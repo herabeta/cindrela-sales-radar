@@ -378,10 +378,10 @@
   "131": [
     "Families, diaspora visitors, holiday groups and New Year leisure travellers",
     "Flights + Hotels + Transfers + Holiday Packages",
-    "Contact today; focus on ready-to-book travellers and immediate availability",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
-    "Follow up every 24–48 hours on active enquiries",
-    "Countdown Nigeria 2026 is within one week in Nigeria — multiple cities; remaining travel enquiries are time-sensitive"
+    "Follow up today on any active enquiry and close remaining travel requirements",
+    "Countdown Nigeria 2026 ends today in Nigeria — multiple cities; remaining travel enquiries should be handled immediately"
   ],
   "153": [
     "Christmas holiday travellers, music fans, families and diaspora visitors",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-19T10:32:27.189499Z",
+    "generated_at": "2026-12-20T10:40:36.672250Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-19",
+    "reference_date": "2026-12-20",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
