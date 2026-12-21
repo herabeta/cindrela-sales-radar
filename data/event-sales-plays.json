@@ -378,10 +378,10 @@
   "131": [
     "Families, diaspora visitors, holiday groups and New Year leisure travellers",
     "Flights + Hotels + Transfers + Holiday Packages",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Countdown Nigeria 2026 ends today in Nigeria — multiple cities; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Countdown Nigeria 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "153": [
     "Christmas holiday travellers, music fans, families and diaspora visitors",
@@ -434,9 +434,9 @@
   "157": [
     "Nigerian tennis fans, families and premium leisure travellers",
     "Flights + Hotels + Transfers + Family Travel + Event Travel",
-    "Begin targeted outreach now; move qualified leads toward quotation",
-    "WARM",
-    "Follow up every 3–5 days with active prospects",
+    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "HOT",
+    "Follow up every 2–3 days with qualified prospects",
     "Australian Open 2027 is within 30 days in Melbourne, Australia; flight, hotel and transfer decisions should be moving now"
   ],
   "158": [
@@ -522,7 +522,7 @@
   "155": [
     "Nigerian football supporters, sports agencies, families and organised fan groups",
     "Flights + Hotels + Visa Assistance + Transfers + Group Travel",
-    "Early planning stage; build the target list and monitor for confirmed travel intent",
+    "Start planning now; identify Nigerian prospects and prepare travel options",
     "EARLY",
     "Review every 2–4 weeks until the event enters the active sales window",
     "AFCON 2027 Early-Planning Pipeline is a future opportunity in Kenya / Tanzania / Uganda; early lead building gives Cindrela more time to qualify and convert travel demand"
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-20T10:40:36.672250Z",
+    "generated_at": "2026-12-21T12:48:02.121522Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-20",
+    "reference_date": "2026-12-21",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
