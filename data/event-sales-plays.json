@@ -394,34 +394,34 @@
   "133": [
     "Families, diaspora visitors, church groups and Christmas holiday travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Family Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Christmas Day 2026 ends today in Nigeria — nationwide; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Christmas Day 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "134": [
     "Diaspora visitors, music fans, families and event travellers heading to Lagos",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Christmas at The Fest 2026 ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Christmas at The Fest 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "135": [
     "Families, carnival visitors, entertainment groups and Lagos holiday travellers",
     "Flights + Hotels + Transfers + Holiday Packages + Event Travel",
-    "Last day — contact active prospects immediately and close any remaining travel enquiries",
-    "HOT",
-    "Follow up today on any active enquiry and close remaining travel requirements",
-    "Eti-Osa Christmas Celebration 2026 ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
+    "Event passed — close active event outreach and move to the next relevant opportunity",
+    "CLOSED",
+    "No routine follow-up; close or recycle the event lead",
+    "Eti-Osa Christmas Celebration 2026 has passed; preserve any converted leads and shift effort to the next travel opportunity"
   ],
   "154": [
     "Music fans, diaspora visitors, entertainment groups and Lagos holiday travellers",
     "Flights + Hotels + Airport Transfers + Holiday Packages + Event Travel",
-    "Contact today; focus on ready-to-book travellers and immediate availability",
+    "Last day — contact active prospects immediately and close any remaining travel enquiries",
     "HOT",
-    "Follow up every 24–48 hours on active enquiries",
-    "Detty December Fest — Legacy Headliner Night is within one week in Lagos, Nigeria; remaining travel enquiries are time-sensitive"
+    "Follow up today on any active enquiry and close remaining travel requirements",
+    "Detty December Fest — Legacy Headliner Night ends today in Lagos, Nigeria; remaining travel enquiries should be handled immediately"
   ],
   "156": [
     "Nigerian tech founders, CTOs, product teams, investors and corporate innovation leaders",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-25T12:00:17.260667Z",
+    "generated_at": "2026-12-26T11:31:46.671201Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-25",
+    "reference_date": "2026-12-26",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
