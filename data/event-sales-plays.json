@@ -442,9 +442,9 @@
   "158": [
     "Nigerian CEOs, senior executives, investors, government leaders and policy delegates",
     "Flights + Hotels + Transfers + Executive Travel",
-    "Begin targeted outreach now; move qualified leads toward quotation",
-    "WARM",
-    "Follow up every 3–5 days with active prospects",
+    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "HOT",
+    "Follow up every 2–3 days with qualified prospects",
     "World Economic Forum Annual Meeting 2027 is within 30 days in Davos, Switzerland; flight, hotel and transfer decisions should be moving now"
   ],
   "159": [
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-27T11:40:00.021030Z",
+    "generated_at": "2026-12-28T13:59:59.885905Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-27",
+    "reference_date": "2026-12-28",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
