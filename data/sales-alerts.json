@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:00:12.991278Z",
+  "generated_at": "2026-12-29T13:23:59.834950Z",
   "rules": [
     {
       "days_before": 90,
@@ -49,7 +49,7 @@
       "url": "https://www.ces.tech/",
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian technology companies, founders, investors and corporate teams may travel to CES for business, networking and product discovery",
-      "days_until": 9,
+      "days_until": 8,
       "alert": {
         "days_before": 14,
         "label": "HIGH PRIORITY",
@@ -75,7 +75,7 @@
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian tennis supporters, families and premium leisure travellers may travel to Melbourne for the Grand Slam",
       "end_date": "2027-01-31",
-      "days_until": 14,
+      "days_until": 13,
       "alert": {
         "days_before": 14,
         "label": "HIGH PRIORITY",
@@ -99,7 +99,7 @@
       "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027",
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian executives, government leaders, investors and business delegates may travel for the global leadership meeting",
-      "days_until": 21,
+      "days_until": 20,
       "alert": {
         "days_before": 30,
         "label": "SELL NOW",
@@ -123,7 +123,7 @@
       "url": "https://www.fiaformulae.com/",
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian motorsport fans and premium leisure travellers may travel for the Formula E race weekend",
-      "days_until": 40,
+      "days_until": 39,
       "alert": {
         "days_before": 60,
         "label": "START OUTREACH",
@@ -148,7 +148,7 @@
       "url": "https://www.nfl.com/",
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian American-football fans, premium leisure travellers and sports groups may travel for Super Bowl week",
-      "days_until": 48,
+      "days_until": 47,
       "alert": {
         "days_before": 60,
         "label": "START OUTREACH",
@@ -172,7 +172,7 @@
       "url": "https://www.fiaformulae.com/",
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian motorsport fans and premium leisure travellers may travel for the race weekend",
-      "days_until": 54,
+      "days_until": 53,
       "alert": {
         "days_before": 60,
         "label": "START OUTREACH",
@@ -198,7 +198,7 @@
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian telecom firms, technology companies, founders and delegates may travel for the global mobile industry event",
       "end_date": "2027-03-04",
-      "days_until": 63,
+      "days_until": 62,
       "alert": {
         "days_before": 90,
         "label": "PLAN AHEAD",
@@ -224,7 +224,7 @@
       "sales_market": "Nigeria",
       "sales_reason": "Nigerian travel companies, tourism officials, destination marketers and trade visitors may travel for the leading tourism trade show",
       "end_date": "2027-03-18",
-      "days_until": 78,
+      "days_until": 77,
       "alert": {
         "days_before": 90,
         "label": "PLAN AHEAD",
