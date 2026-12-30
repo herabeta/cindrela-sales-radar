@@ -426,10 +426,10 @@
   "156": [
     "Nigerian tech founders, CTOs, product teams, investors and corporate innovation leaders",
     "Flights + Hotels + Transfers + Business Travel",
-    "Start active outreach now; qualify dates, traveller count and booking readiness",
+    "Contact today; focus on ready-to-book travellers and immediate availability",
     "HOT",
-    "Follow up every 2–3 days with qualified prospects",
-    "CES 2027 is within 30 days in Las Vegas, USA; flight, hotel and transfer decisions should be moving now"
+    "Follow up every 24–48 hours on active enquiries",
+    "CES 2027 is within one week in Las Vegas, USA; remaining travel enquiries are time-sensitive"
   ],
   "157": [
     "Nigerian tennis fans, families and premium leisure travellers",
@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2026-12-29T13:23:48.040883Z",
+    "generated_at": "2026-12-30T12:39:05.342900Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2026-12-29",
+    "reference_date": "2026-12-30",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
