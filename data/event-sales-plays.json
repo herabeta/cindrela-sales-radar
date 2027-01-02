@@ -536,9 +536,9 @@
     "FIFA Women's World Cup Brazil 2027 — July Knockout & Finals Phase is a future opportunity in Brazil — multiple host cities; early lead building gives Cindrela more time to qualify and convert travel demand"
   ],
   "_engine_meta": {
-    "generated_at": "2027-01-01T13:29:12.686069Z",
+    "generated_at": "2027-01-02T12:01:25.790394Z",
     "engine": "dynamic-date-sales-play-v2",
-    "reference_date": "2027-01-01",
+    "reference_date": "2027-01-02",
     "rules": "Sales timing is based on the event window: upcoming events use start date; live events remain HOT; ended events are CLOSED."
   }
 }
